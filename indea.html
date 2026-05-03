@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tosan Josh Creation Ventures</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f3f4f6;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .hero {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 20px;
+    }
+
+    .buttons {
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      margin: 10px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-white {
+      background: white;
+      color: black;
+    }
+
+    .btn-white:hover {
+      background: #ddd;
+    }
+
+    .btn-outline {
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: black;
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .service-box {
+      background: #f9f9f9;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .service-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-box h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+    }
+
+    .why-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      align-items: center;
+    }
+
+    .why-box {
+      background: black;
+      color: white;
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .why-box p {
+      color: #ccc;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    .contact {
+      background: black;
+      color: white;
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 15px 0;
+    }
+
+    .email-btn {
+      display: inline-block;
+      background: white;
+      color: black;
+      padding: 14px 28px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Tosan Josh Creation Ventures</h1>
+      <p>
+        A creative and professional business focused on delivering quality
+        services, innovation, and reliable solutions for clients and companies.
+      </p>
+
+      <div class="buttons">
+        <a href="mailto:omoletola18@gmail.com" class="btn btn-white">Contact Us</a>
+        <a href="#services" class="btn btn-outline">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section>
+    <div class="container">
+      <div class="card">
+        <h2>About The Business</h2>
+        <p>
+          Tosan Josh Creation Ventures is a registered business dedicated to
+          providing excellent professional and creative services. We aim to
+          work with companies, organizations, and individuals by offering
+          reliable support, innovative ideas, and quality project execution.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2>Our Services</h2>
+
+      <div class="services">
+        <div class="service-box">
+          <h3>Creative Solutions</h3>
+          <p>
+            Innovative ideas and business support tailored to meet company and client needs.
+          </p>
+        </div>
+
+        <div class="service-box">
+          <h3>Professional Services</h3>
+          <p>
+            Reliable and efficient services delivered with professionalism and commitment.
+          </p>
+        </div>
+
+        <div class="service-box">
+          <h3>Business Support</h3>
+          <p>
+            Helping businesses and organizations achieve their goals through quality collaboration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section>
+    <div class="container why-section">
+      <div>
+        <h2>Why Choose Us?</h2>
+
+        <ul>
+          <li>✔ Registered and trusted business venture</li>
+          <li>✔ Dedicated to quality service delivery</li>
+          <li>✔ Professional communication and support</li>
+          <li>✔ Ready to work with companies and clients worldwide</li>
+        </ul>
+      </div>
+
+      <div class="why-box">
+        <h3>Open for Opportunities</h3>
+        <p>
+          We are available for collaborations, contracts, partnerships,
+          and professional opportunities with companies and organizations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+
+      <p>
+        Interested in working with Tosan Josh Creation Ventures?
+        Reach out today.
+      </p>
+
+      <p>
+        21 Tola Bamgbelu Street, Ipaja, Alimosho LG, Lagos State
+      </p>
+
+      <a href="mailto:omoletola18@gmail.com" class="email-btn">
+        omoletola18@gmail.com
+      </a>
+
+      <p>Phone: +234-08038093142</p>
+
+      <p>
+        Website URL: https://tosanjoshcreationventures.netlify.app
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 Tosan Josh Creation Ventures. All rights reserved.
+  </footer>
+
+</body>
+</html>
